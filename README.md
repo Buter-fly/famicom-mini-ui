@@ -5,8 +5,25 @@
 A Nintendo Famicom Mini replica built on a Raspberry Pi 4 in a Retroflag PiStation
 case, running RetroPie 4.8 and Attract-Mode 2.7.0.
 
+![The machine with its screen open](docs/images/machine.jpg)
+
 This page is the manual for that machine. If you want to build something similar, read
 [Where it runs](#where-it-runs) first, then the [build notes](docs/build-notes.md).
+
+## Why this exists
+
+I grew up with Famicom games. I wanted one small machine that is a console at home and
+still has its own screen on the road, with a menu as simple as the Famicom Mini's.
+
+It should also work for people who never open a terminal. You copy a game into a folder,
+press RESET and play.
+
+## Ports
+
+| Front | Back |
+| --- | --- |
+| ![Two controller ports on the front](docs/images/front-ports.jpg) | ![Power and HDMI on the back](docs/images/rear-ports.jpg) |
+| Two USB ports for wired controllers. RESET and POWER are on top, on the left | DC IN for power, HDMI OUT for an external screen |
 
 ## Controls
 
@@ -121,7 +138,7 @@ external screen has no speakers, plug headphones into the 3.5 mm jack and turn o
 
 | Setup | What to expect |
 | --- | --- |
-| Pi 4 in a Retroflag PiStation, RetroPie 4.8 | Everything on this page. This is the only setup it has been used on |
+| Pi 4 in a Retroflag PiStation with its LCD, RetroPie 4.8 | Everything on this page. It was built for this setup and has not been tested on any other |
 | Pi 4 in another case, RetroPie 4.8 | Should mostly work, untested. Without a RESET button you need to assign another way out of a game |
 | Linux PC with Attract-Mode | Needs porting: the scripts assume RetroPie's folders and launch hooks, and this controller's button numbers |
 | RetroArch alone | Not possible. The menu runs in Attract-Mode, outside RetroArch |
@@ -161,6 +178,29 @@ by Nintendo.
 The MIT license covers what was written for this project. The Open Sans font in
 `tools/fonts/` is under the SIL Open Font License, included next to it.
 
-## Status
+## Status and known issues
 
-The machine works. The scripts are the ones running on it, with minor cleanup.
+This is an early version. It works on the machine it was built for, but expect bugs.
+
+- Whether POWER keeps your place in a running game has not been tested. Press RESET first.
+- Auto-Shutdown has only been tested with a shortened timer.
+- Thin black lines used to flicker in CRT mode. They have not come back since a change to
+  the core options on 29 December 2026, and this is still being watched.
+- During the idle demo, the selection frame sometimes sits between two games. It corrects
+  itself when the menu comes back.
+
+The scripts are the ones running on the machine, with minor cleanup.
+
+## Contributing
+
+Help is welcome, including from people who do not write code.
+
+- **Found a bug?** Open an issue. Say which Pi, case and RetroPie version you use, what you
+  did, and what happened.
+- **Tried it on other hardware?** Open an issue even if it failed. Nothing beyond the setup
+  above has been tested.
+- **Fixed or improved something?** Send a pull request. Small ones that change one thing are
+  the easiest to check.
+
+Please do not post ROMs, Nintendo's artwork, sounds or music, or links to them. This is
+looked after in spare time, so answers may take a while.

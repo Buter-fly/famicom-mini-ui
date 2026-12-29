@@ -5,8 +5,23 @@
 用树莓派 4 和 Retroflag PiStation 机壳做的 Famicom Mini 复刻机，系统是 RetroPie 4.8，
 菜单跑在 Attract-Mode 2.7.0 上。
 
+![打开屏幕的机器](docs/images/machine.jpg)
+
 这一页是这台机器的说明书。想自己做一台类似的，先看[能在哪些设备上用](#能在哪些设备上用)，
 再看[搭建笔记](docs/build-notes.md)（英文）。
+
+## 为什么做这个
+
+我是玩红白机游戏长大的。我想要一台小机器：在家是主机，出门时自带屏幕也能玩，菜单像 Famicom Mini 一样简单。
+
+它也应该适合从来不碰终端的人：把游戏复制进文件夹，按 RESET，就能玩。
+
+## 接口
+
+| 正面 | 背面 |
+| --- | --- |
+| ![正面的两个手柄口](docs/images/front-ports.jpg) | ![背面的电源口和 HDMI 口](docs/images/rear-ports.jpg) |
+| 两个 USB 口，接有线手柄。RESET 和 POWER 在机身顶部左侧 | DC IN 接电源，HDMI OUT 接外部屏幕 |
 
 ## 按键
 
@@ -103,7 +118,7 @@
 
 | 设备 | 情况 |
 | --- | --- |
-| Pi 4 + Retroflag PiStation + RetroPie 4.8 | 本页所有功能。目前只在这套设备上用过 |
+| Pi 4 + Retroflag PiStation + 配套 LCD + RetroPie 4.8 | 本页所有功能。这个项目就是为这套设备做的，其他设备都没有测过 |
 | Pi 4 + 其他机壳 + RetroPie 4.8 | 应该大部分能用，没有测过。没有 RESET 键的话，要另外设一个退出游戏的按键 |
 | Linux 电脑 + Attract-Mode | 需要移植：脚本依赖 RetroPie 的目录和启动钩子，以及这支手柄的按键编号 |
 | 只有 RetroArch | 不行。菜单跑在 Attract-Mode 里，不在 RetroArch 里 |
@@ -134,6 +149,23 @@ Nintendo、Family Computer、Famicom 和 Nintendo Entertainment System 是任天
 
 MIT 许可证覆盖为这个项目写的内容。`tools/fonts/` 里的 Open Sans 字体使用 SIL Open Font License，许可证就在字体旁边。
 
-## 状态
+## 状态和已知问题
 
-机器已经能正常使用。仓库里的脚本就是机器上正在运行的那些，只做了少量清理。
+这是早期版本。在我这台机器上能正常使用，但可能还有 bug。
+
+- 游戏中直接按 POWER 会不会保留进度，还没有测过。请先按 RESET。
+- 自动关机只用缩短的倒计时测过。
+- CRT 模式以前会闪细黑线。2026 年 12 月 29 日改了核心选项之后没再出现，还在观察。
+- 待机演示时，选中框偶尔会停在两个游戏中间，回到菜单后会自己恢复。
+
+仓库里的脚本就是机器上正在运行的那些，只做了少量清理。
+
+## 参与维护
+
+欢迎一起维护，不会写代码也可以帮忙。
+
+- **发现 bug：** 开一个 issue，写明你用的树莓派型号、机壳、RetroPie 版本，做了什么，出现了什么。
+- **在别的设备上试过：** 没成功也欢迎开 issue 说一声。除了上面那套设备，其他的都没有测过。
+- **修好或改进了什么：** 发 pull request。一次只改一件事的最容易检查。
+
+请不要上传 ROM、任天堂的美术、音效或音乐，也不要贴它们的链接。这个项目是业余时间维护的，回复可能会慢。
