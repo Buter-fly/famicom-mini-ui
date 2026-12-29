@@ -128,8 +128,9 @@ Nintendo、Family Computer、Famicom 和 Nintendo Entertainment System 是任天
 | --- | --- |
 | [scripts/](scripts/README.md) | 菜单背后的脚本：自动加游戏、存档点、待机演示、显示和音频切换（说明是英文） |
 | [docs/build-notes.md](docs/build-notes.md) | 搭建过程和踩过的坑（英文） |
-| [docs/assets.md](docs/assets.md) | 没有放进来的美术和声音，按文件名列出（英文） |
-| `tools/` | 生成 Options 页、Legal 页和二维码的脚本 |
+| [docs/assets.md](docs/assets.md) | 菜单需要哪些美术和声音，哪些没有放进来（英文） |
+| `sounds/` | 为这个项目原创的菜单音效 |
+| `tools/` | 生成音效、人数表、Options 页、Legal 页和二维码的脚本 |
 
 MIT 许可证覆盖为这个项目写的内容。`tools/fonts/` 里的 Open Sans 字体使用 SIL Open Font License，许可证就在字体旁边。
 

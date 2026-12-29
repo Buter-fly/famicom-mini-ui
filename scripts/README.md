@@ -45,9 +45,10 @@ the machine from starting.
 | `fc_readme.py` | Puts short English and Chinese instructions into the shared folder |
 
 The player count comes from the file name tag first, then `players.txt`, then the
-database, and is 1 if none of them knows. `nes-users.tsv` is not included. It was built
-from [libretro-database](https://github.com/libretro/libretro-database), which is under
-CC BY-SA 4.0. Without it everything still works, but untagged games show as 1P.
+database, and is 1 if none of them knows. `nes-users.tsv` is not included, because the
+data comes from [libretro-database](https://github.com/libretro/libretro-database) and is
+under CC BY-SA 4.0. Build it with `tools/build_nes_users.py` and put it next to
+`fc_players.py`. Without it everything still works, but untagged games show as 1P.
 
 ### Suspend points
 

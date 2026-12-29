@@ -154,8 +154,9 @@ by Nintendo.
 | --- | --- |
 | [scripts/](scripts/README.md) | The scripts behind the menu: automatic game list, suspend points, idle demo, display and audio switches |
 | [docs/build-notes.md](docs/build-notes.md) | What it took to build this, and the problems along the way |
-| [docs/assets.md](docs/assets.md) | The artwork and sounds that are not included, by file name |
-| `tools/` | Scripts that draw the Options and Legal pages and the QR code |
+| [docs/assets.md](docs/assets.md) | Which artwork and sounds the menu needs, and which are not included |
+| `sounds/` | Menu sounds made for this project |
+| `tools/` | Scripts that make the sounds, the player-count table, the Options and Legal pages and the QR code |
 
 The MIT license covers what was written for this project. The Open Sans font in
 `tools/fonts/` is under the SIL Open Font License, included next to it.

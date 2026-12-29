@@ -1,13 +1,15 @@
-# Files that are not included
+# Artwork and sounds
 
-The menu needs these files, and this repository does not provide them or link to them.
-They belong to Nintendo or to davbarc. The names are listed so that you know what to
-replace if you make your own. Everything goes into the layout folder,
+The menu needs the files below. Nintendo's originals are not in this repository and are
+not linked from it. The names are listed so that you know what to replace. Everything
+goes into the layout folder,
 `/opt/retropie/configs/all/attractmode/layouts/FamicomMini/`.
 
-## Sounds and music
+## Sounds: included
 
-Any sounds you made or have the right to use will work.
+The files in `sounds/` were made for this project with `tools/build_sounds.py`. They are
+plain square waves, not recordings of the real console. Copy the folder as it is, or use
+any sounds you have the right to use.
 
 | File | When it plays |
 | --- | --- |
@@ -18,11 +20,15 @@ Any sounds you made or have the right to use will work.
 | `sounds/delete.wav` | Deleting a slot |
 | `sounds/denied.wav` | An action that is not possible |
 | `sounds/launch.wav` | Starting a game |
-| `music/menu.mp3` | Looping in the menu |
 
-Very short or very low sounds are hard to hear on the PiStation's small speaker.
+## Music: not included
 
-## Artwork
+`music/menu.mp3` loops in the menu. Without it the menu is silent and everything else
+works.
+
+## Artwork: not included
+
+These belong to Nintendo or to davbarc.
 
 | Files | What they show |
 | --- | --- |
@@ -36,7 +42,7 @@ Very short or very low sounds are hard to hear on the PiStation's small speaker.
 
 ## What can be generated
 
-Three scripts in `tools/` draw art that belongs to this project:
+These scripts in `tools/` draw art that belongs to this project:
 
 | Script | Output |
 | --- | --- |
