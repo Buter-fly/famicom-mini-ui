@@ -122,7 +122,17 @@ Nintendo、Family Computer、Famicom 和 Nintendo Entertainment System 是任天
 
 这是个人的非商业项目，与任天堂没有关联，也没有得到任天堂的认可。
 
+## 仓库里有什么
+
+| 目录 | 内容 |
+| --- | --- |
+| [scripts/](scripts/README.md) | 菜单背后的脚本：自动加游戏、存档点、待机演示、显示和音频切换（说明是英文） |
+| [docs/build-notes.md](docs/build-notes.md) | 搭建过程和踩过的坑（英文） |
+| [docs/assets.md](docs/assets.md) | 没有放进来的美术和声音，按文件名列出（英文） |
+| `tools/` | 生成 Options 页、Legal 页和二维码的脚本 |
+
+MIT 许可证覆盖为这个项目写的内容。`tools/fonts/` 里的 Open Sans 字体使用 SIL Open Font License，许可证就在字体旁边。
+
 ## 状态
 
-机器已经能正常使用。仓库里现在有说明书和搭建笔记，为这台机器写的脚本正在整理加入。
-MIT 许可证只覆盖这个仓库里的内容。
+机器已经能正常使用。仓库里的脚本就是机器上正在运行的那些，只做了少量清理。

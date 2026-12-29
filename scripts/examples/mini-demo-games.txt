@@ -1,0 +1,2 @@
+# One game per line: the ROM file name without .nes, case-sensitive.
+# fc-scan.py keeps this list in step with the ROM folder at every boot.

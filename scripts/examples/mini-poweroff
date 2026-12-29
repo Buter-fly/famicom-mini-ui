@@ -1,0 +1,5 @@
+#!/bin/sh
+# Retroflag power cut: pull GPIO4 low as the very last step of a halt/poweroff
+case "$1" in
+    poweroff|halt) /usr/bin/raspi-gpio set 4 op dl ;;
+esac

@@ -1,0 +1,3 @@
+# game name;players   (name = ROM file name without .nes; players = 1, 2 or 2s)
+# 2 = taking turns, 2s = both at the same time. Lines starting with # are ignored.
+# Example Game (Japan);2s

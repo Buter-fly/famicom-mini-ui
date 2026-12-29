@@ -148,8 +148,18 @@ of Nintendo. Games remain the property of their respective owners.
 This is a personal, non-commercial project. It is not affiliated with or endorsed
 by Nintendo.
 
+## In this repository
+
+| Folder | Contents |
+| --- | --- |
+| [scripts/](scripts/README.md) | The scripts behind the menu: automatic game list, suspend points, idle demo, display and audio switches |
+| [docs/build-notes.md](docs/build-notes.md) | What it took to build this, and the problems along the way |
+| [docs/assets.md](docs/assets.md) | The artwork and sounds that are not included, by file name |
+| `tools/` | Scripts that draw the Options and Legal pages and the QR code |
+
+The MIT license covers what was written for this project. The Open Sans font in
+`tools/fonts/` is under the SIL Open Font License, included next to it.
+
 ## Status
 
-The machine works. This repository holds the manual and the build
-notes; the scripts written for the machine are being added. The MIT license covers only
-what is in this repository.
+The machine works. The scripts are the ones running on it, with minor cleanup.
