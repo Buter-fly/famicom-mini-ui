@@ -149,6 +149,11 @@ Nintendo、Family Computer、Famicom 和 Nintendo Entertainment System 是任天
 
 MIT 许可证覆盖为这个项目写的内容。`tools/fonts/` 里的 Open Sans 字体使用 SIL Open Font License，许可证就在字体旁边。
 
+## 怎么做出来的
+
+这个项目是我和 Claude（Anthropic 的 AI 模型）联合开发的。我负责设计，在真机上测试每次改动，并和它一起排查 bug。
+Claude 写了在 davbarc 布局之上新增的代码、这些脚本和大部分文档。欢迎大家帮忙检查。
+
 ## 状态和已知问题
 
 这是早期版本。在我这台机器上能正常使用，但可能还有 bug。

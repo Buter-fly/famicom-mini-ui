@@ -178,6 +178,13 @@ by Nintendo.
 The MIT license covers what was written for this project. The Open Sans font in
 `tools/fonts/` is under the SIL Open Font License, included next to it.
 
+## How it was made
+
+This project was developed jointly with Claude, an AI model made by Anthropic. I came up
+with the design, tested every change on the real machine and tracked down the bugs with it.
+Claude wrote the code added on top of davbarc's layout, the scripts and most of this
+documentation. A second pair of eyes on any of it is welcome.
+
 ## Status and known issues
 
 This is an early version. It works on the machine it was built for, but expect bugs.
