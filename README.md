@@ -12,11 +12,45 @@ This page is the manual for that machine. If you want to build something similar
 
 ## Why this exists
 
-I grew up with Famicom games. I wanted one small machine that is a console at home and
-still has its own screen on the road, with a menu as simple as the Famicom Mini's.
+This is for people who love the NES and Famicom era.
+
+The first electronic thing I ever had was a Famicom-style console in China. My grandmother
+bought it for 100 yuan, and she was the one who played it with me. I still remember the
+64-in-1 cartridge and Contra. Those games are where my interest in computers and
+programming began.
+
+I also love the menu of the NES Classic. I looked for a Raspberry Pi version that had its
+idle demo and suspend points too, and could not find one. So I made it: one small machine
+that is a console at home and has its own screen on the road.
+
+What I wanted back is simple. Two people sit next to each other, talk, tell each other
+what to do, and get through a hard game together. Everything runs on the machine itself,
+with no account and no online play. NES games have nothing to buy once you start. Most of
+them ask for patience and give you a challenge, and I believe that plain kind of fun is
+something modern games cannot replace.
 
 It should also work for people who never open a terminal. You copy a game into a folder,
 press RESET and play.
+
+## How I suggest playing
+
+- **With someone next to you.** Two wired controllers, one screen.
+- **Without suspend points.** They are here because the NES Classic has them, but loading
+  one after every mistake breaks the difficulty the game was built around. An idea for a
+  later version is a hardcore mode without them, where RESET simply ends the game, as it
+  did back then.
+- **With the CRT filter on.** My own machine is set up this way: wired controller, the small
+  built-in screen, CRT mode.
+
+Good games for a first evening with two players:
+
+- **Chip 'n Dale Rescue Rangers.** Great music, easy to pick up, and a fair difficulty. Start
+  here.
+- **Contra.** The classic.
+- **Snow Bros.**
+- **Battle City.**
+
+Games are not included.
 
 ## Ports
 
