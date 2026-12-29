@@ -1,9 +1,12 @@
 # Famicom Mini UI
 
+[中文说明](README.zh-CN.md)
+
 A Nintendo Famicom Mini replica built on a Raspberry Pi 4 in a Retroflag PiStation
 case, running RetroPie 4.8 and Attract-Mode 2.7.0.
 
-This page is the manual for that machine.
+This page is the manual for that machine. If you want to build something similar, read
+[Where it runs](#where-it-runs) first, then the [build notes](docs/build-notes.md).
 
 ## Controls
 
@@ -20,6 +23,16 @@ This page is the manual for that machine.
 SELECT offers three orders: **Default**, **Title** (A to Z) and **2 Players**
 (two-player games first). The choice survives a reboot.
 
+After you leave a game with RESET, a small winged window floats over the game list. It
+is the point you just left, and it is not saved yet:
+
+| Button | Action |
+| --- | --- |
+| A | Go back into that game where you left it |
+| B | Discard it |
+| D-pad down | On that game: open its list, then press A to save into a slot. On any other game: discard it and open the other game's list |
+| START | Start the selected game from the beginning, discarding any unsaved point it has |
+
 ### Top menu
 
 Four icons across the top. On every one of these pages, D-pad down returns to the
@@ -32,7 +45,10 @@ game list, B goes back and A confirms.
 | Legal Notices | Credits, trademarks and version numbers |
 | Manual | The QR code that leads to this page |
 
-Auto-Shutdown appears in Options but is not wired to anything yet.
+With Auto-Shutdown on, the machine saves the running game and shuts itself down after
+about an hour without input. The screen and the LED go dark, but the case fan keeps
+spinning until you press POWER. This was tested with a shortened timer, not with the
+full hour.
 
 ### Suspend Point List
 
@@ -59,7 +75,13 @@ Restoring a suspend point overwrites the game's own save data.
 | Button | Action |
 | --- | --- |
 | RESET (on the case) | Return to the menu, leaving an unsaved suspend point |
-| POWER (on the case) | Shut the machine down safely |
+| POWER (on the case) | Shut the machine down |
+| SELECT + START | Open RetroArch's Quick Menu |
+
+Press RESET before POWER. Whether POWER alone keeps your place in a running game has
+not been tested.
+
+RESET behaves differently in the menu: there it restarts the whole machine.
 
 ## Adding games
 
@@ -88,11 +110,31 @@ After a minute without input the machine plays a short pixel show and then start
 random game in demo mode. Any button brings the menu back. It can be switched off
 in Options.
 
+## Sound on an external screen
+
+Plugging a monitor or TV into the PiStation's HDMI port switches off the built-in screen
+and its speaker. The LCD board does this by itself and the Pi cannot override it. If the
+external screen has no speakers, plug headphones into the 3.5 mm jack and turn on
+**Headphone Audio** in Options.
+
+## Where it runs
+
+| Setup | What to expect |
+| --- | --- |
+| Pi 4 in a Retroflag PiStation, RetroPie 4.8 | Everything on this page. This is the only setup it has been used on |
+| Pi 4 in another case, RetroPie 4.8 | Should mostly work, untested. Without a RESET button you need to assign another way out of a game |
+| Linux PC with Attract-Mode | Needs porting: the scripts assume RetroPie's folders and launch hooks, and this controller's button numbers |
+| RetroArch alone | Not possible. The menu runs in Attract-Mode, outside RetroArch |
+
+There is no installer and no SD card image. The menu needs davbarc's layout and
+Nintendo's artwork, and neither can be redistributed here.
+
 ## What this is built on
 
 The interface is a heavily modified version of **davbarc's Famicom Mini / NES Mini
 layout** for Attract-Mode, released on the Attract-Mode forum in March 2017. That
-forum is offline at the time of writing.
+forum is offline at the time of writing. The layout came without a license, so neither
+it nor the modified version is included.
 
 Attract-Mode, RetroPie, RetroArch, FCEUmm and Nestopia are free software released
 under the GNU General Public License, and their source is available from the
@@ -108,6 +150,6 @@ by Nintendo.
 
 ## Status
 
-The machine works; this repository is new. The scripts written for it are being
-cleaned up and added here. Neither Nintendo's artwork nor davbarc's layout will be
-included.
+The machine works. This repository holds the manual and the build
+notes; the scripts written for the machine are being added. The MIT license covers only
+what is in this repository.
