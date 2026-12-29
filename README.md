@@ -136,8 +136,16 @@ RESET behaves differently in the menu: there it restarts the whole machine.
 
 ## Adding games
 
-The machine shares a folder over the network. Everything below is done from a file
-manager, with no terminal involved.
+The machine shares a folder over your home network. Everything below is done from a file
+manager on a computer in the same network, with no terminal involved.
+
+Open the folder first:
+
+- **Linux and macOS:** `smb://retropie.local/roms`
+- **Windows:** `\\RETROPIE\roms` in the address bar of File Explorer (not tested yet)
+
+If the name is not found, use the machine's IP address instead, for example
+`smb://192.168.0.50/roms`. Your router's list of devices shows it.
 
 - **Add a game.** Copy a `.nes` file into the shared folder, then press RESET. The
   new card appears in the list.
@@ -154,6 +162,19 @@ manager, with no terminal involved.
   is the orange badge for games two people can play at the same time and `2P` is
   the grey badge for taking turns. Without a tag the machine looks the game up in a
   database, and that lookup cannot tell those two apart.
+
+## Menu music
+
+The menu plays one file in a loop, and it does not come with one. To add your own mp3, name
+it `menu.mp3` and send it from a computer. This needs a terminal, and SSH switched on in the
+machine's RetroPie settings:
+
+```
+ssh pi@retropie.local mkdir -p /opt/retropie/configs/all/attractmode/layouts/FamicomMini/music
+scp menu.mp3 pi@retropie.local:/opt/retropie/configs/all/attractmode/layouts/FamicomMini/music/
+```
+
+Then turn on **Background Music** in Options.
 
 ## Idle demo
 
@@ -178,7 +199,9 @@ external screen has no speakers, plug headphones into the 3.5 mm jack and turn o
 | RetroArch alone | Not possible. The menu runs in Attract-Mode, outside RetroArch |
 
 There is no installer and no SD card image. The menu needs davbarc's layout and
-Nintendo's artwork, and neither can be redistributed here.
+Nintendo's artwork, and neither can be redistributed here. That includes the idle show, the
+Options page and the winged window, which are all part of the menu. See
+[how far you can get today](docs/build-notes.md#how-far-you-can-get-today).
 
 ## What this is built on
 

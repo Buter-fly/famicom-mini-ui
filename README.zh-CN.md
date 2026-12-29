@@ -118,7 +118,14 @@
 
 ## 加游戏
 
-机器在局域网里共享一个文件夹。下面的操作都在文件管理器里完成，不需要终端。
+机器在家里的局域网中共享一个文件夹。下面的操作都在同一网络里的电脑上，用文件管理器完成，不需要终端。
+
+先打开这个文件夹：
+
+- **Linux 和 macOS：** `smb://retropie.local/roms`
+- **Windows：** 在文件资源管理器的地址栏输入 `\\RETROPIE\roms`（还没有测过）
+
+如果找不到，就换成机器的 IP 地址，例如 `smb://192.168.0.50/roms`。IP 可以在路由器的设备列表里看到。
 
 - **加游戏：** 把 `.nes` 文件放进共享文件夹，按 RESET，列表里会出现新卡片。
 - **加封面：** 把图片（png、jpg、bmp、webp，大小不限）放进 `covers/`，文件名和 ROM 相同，不带扩展名。
@@ -128,6 +135,18 @@
 - **改名：** 改过名的文件算新游戏，旧存档点对不上，封面也要重新放。改回原名就都恢复。
 - **指定人数：** 在文件名里加 `(1P)`、`(2P)` 或 `(2sP)`。`2sP` 是橙色角标，表示两人同时玩；
   `2P` 是灰色角标，表示轮流玩。不加的话机器会查数据库，但数据库分不出这两种。
+
+## 菜单音乐
+
+菜单会循环播放一个音乐文件，但仓库里没有附带。想加自己的 mp3，先改名为 `menu.mp3`，再从电脑传过去。
+这一步需要终端，并且要先在 RetroPie 设置里打开 SSH：
+
+```
+ssh pi@retropie.local mkdir -p /opt/retropie/configs/all/attractmode/layouts/FamicomMini/music
+scp menu.mp3 pi@retropie.local:/opt/retropie/configs/all/attractmode/layouts/FamicomMini/music/
+```
+
+然后在 Options 里打开 **Background Music**。
 
 ## 待机演示
 
@@ -149,6 +168,8 @@
 | 只有 RetroArch | 不行。菜单跑在 Attract-Mode 里，不在 RetroArch 里 |
 
 这里没有安装程序，也没有 SD 卡镜像。菜单需要 davbarc 的布局和任天堂的美术，这两样都不能在这里分发。
+待机动画、Options 页和带翅膀的小窗口都属于菜单，所以也不在里面。
+目前能装到哪一步，见[搭建笔记](docs/build-notes.md#how-far-you-can-get-today)（英文）。
 
 ## 基于什么
 

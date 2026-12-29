@@ -24,7 +24,7 @@ any sounds you have the right to use.
 ## Music: not included
 
 `music/menu.mp3` loops in the menu. Without it the menu is silent and everything else
-works.
+works. [How to add your own](../README.md#menu-music).
 
 ## Artwork: not included
 

@@ -7,6 +7,32 @@ checked on other hardware.
 
 This is not an installer. See [Where it runs](../README.md#where-it-runs).
 
+## How far you can get today
+
+With a Pi 4, a PiStation with its LCD, and what is in this repository:
+
+| Step | Possible? | Notes |
+| --- | --- | --- |
+| 1. Play NES games on the machine | Yes | Install the RetroPie 4.8 image for the Pi 4. It has everything needed |
+| 2. Make RESET and POWER work | Yes | Retroflag's buttons need a script, see below |
+| 3. Start Attract-Mode | Yes | See the next section. It opens with one of its own layouts |
+| 4. Add games and covers by copying files | Yes | The `fc` files in `scripts/`, plus `examples/samba-roms.conf` |
+| 5. Use suspend points | By command | `mini-suspend.sh` and `mini-pick.sh` over SSH. No screen for them |
+| 6. Get the menu in the photo | **No** | It needs davbarc's layout, the changes made to it, and the artwork |
+| 7. Idle show, Options, Sort, winged window | **No** | They are part of that menu. `mini-demo.sh` only handles the games the menu starts |
+
+Step 6 changes only if davbarc allows the modified layout to be published. He has been
+asked.
+
+### RESET and POWER
+
+This machine uses the Multi Switch script from
+[crcerror/retroflag-picase](https://github.com/crcerror/retroflag-picase). In a game, RESET
+closes the emulator, so RetroArch saves the unsaved point. In the menu it restarts the
+machine. The PiStation is not on that project's list of cases, but the script works here.
+It runs as root, so download it and read it before you start it. The SAFE SHUTDOWN switch in
+the case must be on.
+
 ## Building Attract-Mode on RetroPie 4.8
 
 RetroPie 4.8's own Attract-Mode build script no longer matches current Attract-Mode. These

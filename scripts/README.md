@@ -77,7 +77,7 @@ the real console behaves, but it is a surprise if you rely on RetroArch's own au
 | File | Job |
 | --- | --- |
 | `attract-run.sh` | Starts everything, and restarts Attract-Mode if it crashes |
-| `mini-demo.sh`, `mini-demo-watch.py` | Idle demo. The player's unsaved point is moved aside and put back afterwards |
+| `mini-demo.sh`, `mini-demo-watch.py` | Runs a game as an idle demo. The player's unsaved point is moved aside and put back afterwards. The menu layout decides when a demo starts, so nothing here starts one by itself |
 | `mini-options.sh` | Stores the Options page settings |
 | `mini-display.sh`, `mini-display.d/` | Switches between CRT, 4:3 and Pixel Perfect |
 | `mini-audio.sh` | Switches between HDMI and the 3.5 mm jack |
