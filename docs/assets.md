@@ -28,7 +28,12 @@ works. [How to add your own](../README.md#menu-music).
 
 ## Artwork: not included
 
-These belong to Nintendo or to davbarc.
+These belong to Nintendo, to other game companies or to davbarc.
+
+If you want the look of the original console, you have to supply these files yourself, and
+only if you have the right to use them. Owning the console does not always give you that
+right; it depends on where you live. Please do not ask for the files here or post links to
+them. You can also draw your own.
 
 | Files | What they show |
 | --- | --- |

@@ -167,6 +167,10 @@ scp menu.mp3 pi@retropie.local:/opt/retropie/configs/all/attractmode/layouts/Fam
 | Linux 电脑 + Attract-Mode | 需要移植：脚本依赖 RetroPie 的目录和启动钩子，以及这支手柄的按键编号 |
 | 只有 RetroArch | 不行。菜单跑在 Attract-Mode 里，不在 RetroArch 里 |
 
+Retroflag 机壳不是必需的。它提供的是屏幕、RESET 和 POWER 按键，以及关机时断电。用别的机壳时，
+可以改成按 SELECT + START 退出游戏：在 `scripts/examples/` 的手柄配置文件里，把 `input_exit_emulator_btn`
+设为 `"9"`，把 `input_menu_toggle_btn` 设为 `"nul"`。不要安装 `mini-poweroff`。
+
 这里没有安装程序，也没有 SD 卡镜像。菜单需要 davbarc 的布局和任天堂的美术，这两样都不能在这里分发。
 待机动画、Options 页和带翅膀的小窗口都属于菜单，所以也不在里面。
 目前能装到哪一步，见[搭建笔记](docs/build-notes.md#how-far-you-can-get-today)（英文）。

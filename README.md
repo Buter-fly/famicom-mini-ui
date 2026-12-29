@@ -198,6 +198,12 @@ external screen has no speakers, plug headphones into the 3.5 mm jack and turn o
 | Linux PC with Attract-Mode | Needs porting: the scripts assume RetroPie's folders and launch hooks, and this controller's button numbers |
 | RetroArch alone | Not possible. The menu runs in Attract-Mode, outside RetroArch |
 
+The Retroflag case is not what makes this work. It provides the screen, the RESET and POWER
+buttons and the power cut at shutdown. In another case, let SELECT + START close the game
+instead of RESET: in the controller file from `scripts/examples/`, set
+`input_exit_emulator_btn` to `"9"` and `input_menu_toggle_btn` to `"nul"`. Leave out
+`mini-poweroff`.
+
 There is no installer and no SD card image. The menu needs davbarc's layout and
 Nintendo's artwork, and neither can be redistributed here. That includes the idle show, the
 Options page and the winged window, which are all part of the menu. See
